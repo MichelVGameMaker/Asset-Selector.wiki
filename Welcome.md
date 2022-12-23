@@ -1,6 +1,4 @@
-# G2L_Asset_Selector
-
-Assets selection widget for imguigml allowing to scan existing assets (object, sprite, audio, shader…), display them in a sortable list and allow user to pick one.
+G2L_Asset_Selector is a selection widget for imguigml allowing to scan existing assets (object, sprite, audio, shader…), display them in a sortable list and allow user to pick one.
 
 
 ## About
